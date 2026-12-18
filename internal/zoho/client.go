@@ -49,8 +49,8 @@ type MessageSummary struct {
 }
 
 type MessageContent struct {
-	MessageID string `json:"messageId"`
-	Content   string `json:"content"`
+	MessageID json.Number `json:"messageId"`
+	Content   string      `json:"content"`
 }
 
 type DraftInput struct {
